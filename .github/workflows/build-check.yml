@@ -11,3 +11,9 @@ jobs:
         run: |
           git add -A
           git diff --cached --stat --exit-code || { echo "Run scripts/build.sh and commit dist/ and CATALOG.md"; exit 1; }
+  knowledge-cards:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check knowledge cards and index
+        run: scripts/check-knowledge.sh

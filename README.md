@@ -15,6 +15,7 @@ It starts from [addyosmani/agent-skills](https://github.com/addyosmani/agent-ski
 | `commands/` | Our own slash-command harnesses | When invoked |
 | `hooks/` | Hook scripts and `hooks.json`; `session-start.sh` injects the house rules into every session | On events |
 | `templates/repo/` | Starter files for every new repo (`AGENTS.md`, PR template, `.editorconfig`) | When creating a repo |
+| `knowledge/` | Rule cards from laws and graded best-practice cards, with `INDEX.md` listing them all. Format in `knowledge/README.md`; `scripts/check-knowledge.sh` checks it | By the assistant: `INDEX.md` first, cards on demand |
 | `references/` | Checklists that skills link to | Via skills |
 | `evals/` | Tests for our own skills | CI / on demand |
 | `upstream/addyosmani-agent-skills/` | Vendored upstream, pinned to a release. **Never edit.** | Build input |
